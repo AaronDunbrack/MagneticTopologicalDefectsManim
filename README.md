@@ -1,11 +1,11 @@
 # Topological defects in magnets: Manim animations
 
 The source code of a [Manim Community](https://www.manim.community/)
-animation that introduces topological defects in magnets: spins and
-magnets, winding numbers in 1D, merons and skyrmions in 2D, and hedgehogs
-and hopfions in 3D. It is published so that anyone can reuse a snippet, such
-as the 3D spin-arrow helper, the sphere-wrapping animation or the hopfion
-construction.
+animation that introduces topological defects in magnets: spins and magnets,
+winding numbers in 1D, merons and skyrmions in 2D, and hedgehogs and hopfions
+in 3D. The video is available
+[on YouTube](https://www.youtube.com/watch?v=WTeHrk2LbRU). The code is
+published so that anyone can reuse a snippet.
 
 ## Contents
 
@@ -14,7 +14,7 @@ construction.
 | `style.py` | Shared palette, the `SpinArrow` / `spin_arrow` mobject, rotation helpers (`slerp`, `rotate_vector`), depth sorting, fixed-in-frame fading and caption helpers, and subtitle export. |
 | `intro.py` | `IntroScene`: a spin, a field of spins, a ferromagnet and magnons. |
 | `defects_1d.py` | `OneDScene`: the winding number of a spin chain. |
-| `defects_2d.py` | `TwoDScene`: merons and antimerons. `SkyrmionScene`: skyrmions, antiskyrmions, the sweep-versus-sphere picture of the skyrmion number, and the merge of a skyrmion with an antiskyrmion. |
+| `defects_2d.py` | `TwoDScene`: merons and antimerons. `SkyrmionScene`: skyrmions, antiskyrmions, two pictures of the skyrmion number, and the merge of a skyrmion with an antiskyrmion. |
 | `defects_3d.py` | `HedgehogScene`: hedgehogs, antihedgehogs and their cancellation. `HopfionScene`: building a hopfion from a skyrmion and showing that its loops are linked. |
 | `render_all.sh` | Renders every scene and joins them into one video. |
 | `add_subtitles.sh`, `concat_srt.py` | Helpers for subtitles (see below). |
@@ -101,14 +101,14 @@ Community Edition, which the code depends on, is also MIT-licensed and is not
 included here.
 
 The MIT License covers the code only. The video made with it, including its
-narration script and visual design, is licensed separately under
+captions and visual design, is licensed separately under
 [CC BY-NC 4.0](https://creativecommons.org/licenses/by-nc/4.0/): it may be
 shared and adapted with attribution for noncommercial purposes such as
 teaching and presentations. See [NOTICE](NOTICE).
 
 ## Authorship
 
-The animation, its design and choreography, and the narration script are by
+The animation, its design and choreography, and the caption text are by
 Aaron Dunbrack. Much of the code was written with the help of an AI coding
 assistant (Claude, by Anthropic), working from the author's detailed
 direction and revised by the author over many iterations of reviewing the
